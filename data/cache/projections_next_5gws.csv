@@ -1,34 +1,34 @@
 id,web_name,team_name,position,price,ep_total,exp_minutes
-1,Raya,Arsenal,GK,6.2,22.05,422.0712
+1,Raya,Arsenal,GK,6.2,22.05,425.0687
 2,Arrizabalaga,Arsenal,GK,4.9,22.05,357.2343
-3,Meslier,Arsenal,GK,4.9,22.05,357.21000000000004
-4,Gabriel,Arsenal,DEF,8.4,22.05,363.6657
-5,J.Timber,Arsenal,DEF,6.5,22.05,387.04537500000004
-6,Saliba,Arsenal,DEF,5.9,22.05,380.7656222222222
+3,Meslier,Arsenal,GK,4.8,22.05,357.21000000000004
+4,Gabriel,Arsenal,DEF,8.4,22.05,365.57973
+5,J.Timber,Arsenal,DEF,6.5,22.05,387.74024999999995
+6,Saliba,Arsenal,DEF,5.9,22.05,385.6818333333333
 7,Lewis-Skelly,Arsenal,MID,5.2,13.01,313.680432
-8,Calafiori,Arsenal,DEF,5.5,22.05,392.77253333333334
-9,Hincapie,Arsenal,DEF,5.2,22.05,388.94488888888884
-10,White,Arsenal,DEF,5.2,22.05,396.72475
+8,Calafiori,Arsenal,DEF,5.5,22.05,392.5118666666667
+9,Hincapie,Arsenal,DEF,5.2,22.05,390.3339777777778
+10,White,Arsenal,DEF,5.2,22.05,396.75166666666667
 11,Mosquera,Arsenal,DEF,5.0,22.05,375.105
 12,Saka,Arsenal,MID,9.4,13.01,0.0
-13,Rice,Arsenal,MID,7.4,13.01,361.4366166666667
-14,Eze,Arsenal,MID,6.2,13.01,325.30434300000013
-15,Ødegaard,Arsenal,MID,6.8,13.01,335.42971800000004
-16,Madueke,Arsenal,MID,6.2,13.01,355.61526000000003
-17,Merino,Arsenal,MID,5.6,13.01,317.09960099999995
+13,Rice,Arsenal,MID,7.4,13.01,363.97998000000007
+14,Eze,Arsenal,MID,6.2,13.01,325.878072
+15,Ødegaard,Arsenal,MID,6.8,13.01,341.33463
+16,Madueke,Arsenal,MID,6.2,13.01,356.88986666666665
+17,Merino,Arsenal,MID,5.6,13.01,319.393269
 18,Martinelli,Arsenal,MID,6.3,13.01,0.0
 19,Zubimendi,Arsenal,MID,5.2,13.01,345.34794666666664
 20,Dowman,Arsenal,MID,5.2,13.01,347.18861666666663
 22,Nwaneri,Arsenal,MID,5.4,13.01,0.0
 23,Fábio Vieira,Arsenal,MID,5.5,13.01,0.0
 24,Nelson,Arsenal,MID,5.5,13.01,0.0
-25,Gyökeres,Arsenal,FWD,6.9,10.0,314.745444
-26,Havertz,Arsenal,FWD,7.5,10.0,372.6255
+25,Gyökeres,Arsenal,FWD,6.9,10.0,315.8941500000001
+26,Havertz,Arsenal,FWD,7.5,10.0,382.30686
 27,G.Jesus,Arsenal,FWD,5.9,10.0,0.0
-31,Konsa,Arsenal,DEF,4.5,22.05,384.5437777777778
-452,Bruno G.,Arsenal,MID,6.7,13.01,363.53460000000007
-557,Tzolis,Arsenal,MID,6.0,13.01,362.72669333333334
-29,M.Bizot,Aston Villa,GK,4.5,21.58,396.927
+31,Konsa,Arsenal,DEF,4.5,22.05,384.4143888888889
+452,Bruno G.,Arsenal,MID,6.7,13.01,363.5099
+557,Tzolis,Arsenal,MID,6.0,13.01,365.9445400000001
+29,M.Bizot,Aston Villa,GK,4.4,21.58,396.927
 30,Digne,Aston Villa,DEF,4.5,21.58,0.0
 32,Cash,Aston Villa,DEF,4.3,21.58,395.06451111111113
 33,Mings,Aston Villa,DEF,4.4,21.58,390.20128333333327
@@ -38,7 +38,7 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 37,Lindelöf,Aston Villa,DEF,4.5,21.58,0.0
 38,A.García,Aston Villa,DEF,4.0,21.58,0.0
 39,Nedeljkovic,Aston Villa,DEF,4.0,21.58,0.0
-41,Buendía,Aston Villa,MID,5.6,12.9,325.23800400000005
+41,Buendía,Aston Villa,MID,5.6,12.9,325.21589100000006
 44,Bailey,Aston Villa,MID,5.4,12.9,0.0
 45,McGinn,Aston Villa,MID,5.3,12.9,325.74660300000005
 46,Barkley,Aston Villa,MID,4.8,12.9,349.12349333333333
@@ -46,9 +46,9 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 48,Onana,Aston Villa,MID,4.9,12.9,0.0
 49,Iling Jr,Aston Villa,MID,5.0,12.9,0.0
 50,Burrowes,Aston Villa,MID,4.3,12.9,309.66624
-51,George Hemmings,Aston Villa,MID,4.2,12.9,345.39491999999996
-52,Alysson,Aston Villa,MID,5.1,12.9,292.33944999999994
-53,Manzambi,Aston Villa,MID,6.3,12.9,391.1604666666666
+51,George Hemmings,Aston Villa,MID,4.2,12.9,345.41840666666656
+52,Alysson,Aston Villa,MID,5.1,12.9,292.319625
+53,Manzambi,Aston Villa,MID,6.3,12.9,391.4248
 54,Gomes,Aston Villa,MID,5.5,12.9,0.0
 55,Watkins,Aston Villa,FWD,7.8,10.0,0.0
 56,Abraham,Aston Villa,FWD,5.5,10.0,344.02680000000004
@@ -68,7 +68,7 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 57,Petrović,Bournemouth,GK,4.5,21.74,376.065585
 58,Forster,Bournemouth,GK,3.9,21.74,357.8904
 59,Dennis,Bournemouth,GK,4.0,21.74,0.0
-60,Hill,Bournemouth,DEF,6.0,21.74,371.96255
+60,Hill,Bournemouth,DEF,6.0,21.74,371.987625
 61,Truffert,Bournemouth,DEF,5.4,21.74,0.0
 62,Diakité,Bournemouth,DEF,4.9,21.74,339.26232749999997
 63,Milosavljević,Bournemouth,DEF,4.9,21.74,374.85
@@ -76,7 +76,7 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 65,J.Araujo,Bournemouth,DEF,4.4,21.74,374.85
 66,Soler,Bournemouth,DEF,4.0,21.74,376.28952222222216
 67,Rayan,Bournemouth,MID,6.3,12.93,321.4192800000001
-68,Tavernier,Bournemouth,MID,6.7,12.93,335.4061230000001
+68,Tavernier,Bournemouth,MID,6.7,12.93,335.1603060000001
 69,Scott,Bournemouth,MID,5.9,12.93,358.48106666666666
 70,Kluivert,Bournemouth,MID,5.9,12.93,358.92376
 71,Cook,Bournemouth,MID,4.8,12.93,310.749738
@@ -86,27 +86,27 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 75,Christie,Bournemouth,MID,5.0,12.93,348.43899999999996
 76,Tóth.A,Bournemouth,MID,4.8,12.93,0.0
 77,Adli,Bournemouth,MID,4.8,12.93,352.261
-78,Kroupi.Jr,Bournemouth,MID,7.3,12.93,352.42874333333333
-79,Evanilson,Bournemouth,FWD,6.6,10.0,330.6114630000001
+78,Kroupi.Jr,Bournemouth,MID,7.3,12.93,352.40477999999996
+79,Evanilson,Bournemouth,FWD,6.6,10.0,330.10286400000007
 80,Enes Ünal,Bournemouth,FWD,5.5,10.0,0.0
 81,Rodríguez,Bournemouth,FWD,6.0,10.0,347.2122333333333
 566,Silva,Bournemouth,DEF,5.3,21.74,368.674155
 573,Sanchez,Bournemouth,DEF,4.3,21.74,0.0
 608,Jebbison,Bournemouth,FWD,4.9,10.0,309.60306
 615,Di Gregorio,Bournemouth,GK,4.5,21.74,357.21000000000004
-82,Kelleher,Brentford,GK,5.0,21.57,425.7106
+82,Kelleher,Brentford,GK,5.0,21.57,425.73945000000003
 83,Valdimarsson,Brentford,GK,4.4,21.57,357.25860000000006
 84,Collins,Brentford,DEF,5.4,21.57,0.0
-85,Van den Berg,Brentford,DEF,4.9,21.57,408.3366
-86,Lewis-Potter,Brentford,MID,5.7,12.89,330.7014750000001
-87,Ajer,Brentford,DEF,4.7,21.57,408.13175000000007
-88,Kayode,Brentford,DEF,4.5,21.57,365.50909499999995
+85,Van den Berg,Brentford,DEF,4.9,21.57,408.39213333333333
+86,Lewis-Potter,Brentford,MID,5.7,12.89,330.72389999999996
+87,Ajer,Brentford,DEF,4.8,21.57,408.24225000000007
+88,Kayode,Brentford,DEF,4.5,21.57,365.53382999999997
 89,Henry,Brentford,DEF,4.3,21.57,0.0
 90,Hickey,Brentford,DEF,4.4,21.57,0.0
 92,Ji-soo,Brentford,DEF,4.4,21.57,337.36500000000007
 93,Schuster,Brentford,DEF,4.3,21.57,0.0
-94,Schade,Brentford,MID,5.7,12.89,356.92098
-95,O.Dango,Brentford,MID,6.4,12.89,349.484499
+94,Schade,Brentford,MID,5.7,12.89,356.89680000000004
+95,O.Dango,Brentford,MID,6.4,12.89,349.531845
 96,Damsgaard,Brentford,MID,5.2,12.89,361.25271000000004
 97,Jensen,Brentford,MID,5.4,12.89,350.3738333333333
 98,Janelt,Brentford,MID,5.0,12.89,360.22328333333337
@@ -116,18 +116,18 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 103,Dasilva,Brentford,MID,4.8,12.89,343.98
 105,Anthony,Brentford,MID,5.9,12.89,330.92911799999996
 106,Thiago,Brentford,FWD,7.9,10.0,366.1281
-107,Furo,Brentford,FWD,4.4,10.0,258.07275
+107,Furo,Brentford,FWD,4.4,10.0,258.05519999999996
 108,Wilson,Brentford,FWD,5.3,10.0,0.0
 565,M.Sangaré,Brentford,MID,5.2,12.89,324.88404
 620,Diouf,Brentford,DEF,4.4,21.57,343.635875
 657,Nunes,Brentford,MID,4.5,12.89,310.7286
 660,Fredrick,Brentford,DEF,4.0,21.57,337.36500000000007
-661,Balcombe,Brentford,GK,4.0,21.57,363.84975
+661,Balcombe,Brentford,GK,4.0,21.57,363.8745
 109,Verbruggen,Brighton,GK,5.0,21.74,406.80792
-111,Steele,Brighton,GK,3.8,21.74,357.91470000000004
+111,Steele,Brighton,GK,3.8,21.74,357.939
 113,F.Kadıoğlu,Brighton,DEF,4.3,21.74,412.03287222222224
 114,Boscagli,Brighton,DEF,4.5,21.74,397.94690833333334
-115,De Cuyper,Brighton,DEF,5.8,21.74,392.34703749999994
+115,De Cuyper,Brighton,DEF,5.8,21.74,392.424175
 116,Dunk,Brighton,DEF,4.4,21.74,0.0
 117,Coppola,Brighton,DEF,4.5,21.74,337.36500000000007
 118,Igor,Brighton,DEF,4.5,21.74,0.0
@@ -135,11 +135,11 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 120,Svoboda,Brighton,DEF,5.0,21.74,340.51191249999994
 121,Mitoma,Brighton,MID,5.9,12.93,0.0
 122,Minteh,Brighton,MID,5.8,12.93,353.55905
-123,Hinshelwood,Brighton,MID,5.8,12.93,369.61080000000004
-124,Groß,Brighton,MID,6.4,12.93,348.589332
+123,Hinshelwood,Brighton,MID,5.8,12.93,369.66106666666667
+124,Groß,Brighton,MID,6.4,12.93,348.497604
 125,Georginio,Brighton,FWD,5.1,10.0,351.69576
 126,O'Riley,Brighton,MID,5.4,12.93,344.0034
-127,Gomez,Brighton,MID,5.1,12.93,346.72310400000003
+127,Gomez,Brighton,MID,5.1,12.93,346.79353800000007
 128,Buonanotte,Brighton,MID,5.0,12.93,0.0
 129,Ayari,Brighton,MID,5.2,12.93,358.97255333333334
 130,Wieffer,Brighton,DEF,4.8,21.74,379.7349972222222
@@ -148,10 +148,10 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 134,Oriola,Brighton,MID,4.3,12.93,309.62412000000006
 135,Yohanna,Brighton,MID,4.7,12.93,0.0
 137,Tzimas,Brighton,FWD,5.4,10.0,171.99
-138,Kostoulas,Brighton,FWD,5.4,10.0,333.69023999999996
+138,Kostoulas,Brighton,FWD,5.4,10.0,333.71286
 139,Ferguson,Brighton,FWD,4.9,10.0,0.0
 328,Struijk,Brighton,DEF,4.9,21.74,406.1427500000001
-504,Vuskovic,Brighton,DEF,5.6,21.74,417.2718472222223
+504,Vuskovic,Brighton,DEF,5.6,21.74,417.32804166666665
 594,David,Brighton,FWD,5.9,10.0,309.62412000000006
 600,Osman,Brighton,MID,4.9,12.93,311.30190000000005
 605,Yalcouyé,Brighton,MID,4.2,12.93,0.0
@@ -160,95 +160,96 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 639,Andrés,Brighton,MID,5.5,12.93,361.8406133333333
 652,Azeez,Brighton,MID,5.5,12.93,345.25399999999996
 658,Ibrahim,Brighton,MID,4.5,12.93,309.582
-28,Martinez,Chelsea,GK,4.9,22.2,412.524
-40,Rogers,Chelsea,MID,8.1,13.05,337.497732
-101,Henderson,Chelsea,MID,4.9,13.05,347.3303166666666
-136,Welbeck,Chelsea,FWD,5.7,10.0,351.79144
+28,Martinez,Chelsea,GK,4.9,22.2,416.9439
+40,Rogers,Chelsea,MID,8.1,13.05,344.623656
+101,Henderson,Chelsea,MID,4.9,13.05,349.24222666666657
+136,Welbeck,Chelsea,FWD,5.7,10.0,353.06604666666664
 140,Sánchez,Chelsea,GK,4.9,22.2,0.0
 141,Jörgensen,Chelsea,GK,5.0,22.2,0.0
 142,James,Chelsea,DEF,5.2,22.2,0.0
 143,Chalobah,Chelsea,DEF,5.5,22.2,0.0
-144,Gusto,Chelsea,DEF,4.7,22.2,380.5844777777778
-145,Fofana,Chelsea,DEF,5.0,22.2,374.90099999999995
+144,Gusto,Chelsea,DEF,4.7,22.2,395.86341666666664
+145,Fofana,Chelsea,DEF,5.0,22.2,376.28952222222216
 146,B.Badiashile,Chelsea,DEF,4.5,22.2,0.0
 148,Hato,Chelsea,DEF,4.4,22.2,0.0
-149,Colwill,Chelsea,DEF,4.8,22.2,0.0
+149,Colwill,Chelsea,DEF,4.8,22.2,398.6685111111111
 150,M.Sarr,Chelsea,DEF,4.5,22.2,0.0
-151,Acheampong,Chelsea,DEF,4.5,22.2,392.39093055555554
-152,Palestra,Chelsea,DEF,5.2,22.2,384.00473611111113
-154,Palmer,Chelsea,MID,9.5,13.05,365.90181333333334
-156,Neto,Chelsea,MID,6.6,13.05,340.75579200000004
-157,Estêvão,Chelsea,MID,6.3,13.05,328.72437
-158,Gittens,Chelsea,MID,5.8,13.05,257.98499999999996
-159,Caicedo,Chelsea,MID,5.3,13.05,374.2496766666667
-161,Lavia,Chelsea,MID,5.0,13.05,323.95857
+151,Acheampong,Chelsea,DEF,4.5,22.2,397.2524111111111
+152,Palestra,Chelsea,DEF,5.2,22.2,384.6991388888889
+154,Palmer,Chelsea,MID,9.5,13.05,374.99618
+156,Neto,Chelsea,MID,6.6,13.05,338.453388
+157,Estêvão,Chelsea,MID,6.3,13.05,332.71758
+158,Gittens,Chelsea,MID,5.8,13.05,343.98
+159,Caicedo,Chelsea,MID,5.3,13.05,378.71262
+161,Lavia,Chelsea,MID,5.0,13.05,322.23843600000004
 163,D.Essugo,Chelsea,MID,4.5,13.05,0.0
 164,Quenda,Chelsea,MID,5.2,13.05,345.25399999999996
-165,João Pedro,Chelsea,FWD,7.6,10.0,352.0416466666666
+165,João Pedro,Chelsea,FWD,7.7,10.0,281.51135999999997
 168,Marc Guiu,Chelsea,FWD,5.0,10.0,0.0
 169,Mheuka,Chelsea,FWD,4.5,10.0,309.66624
 170,Emegha,Chelsea,FWD,4.9,10.0,0.0
-200,Lacroix,Chelsea,DEF,5.8,22.2,375.7935
+200,Lacroix,Chelsea,DEF,5.8,22.2,379.9689833333333
 560,Penders,Chelsea,GK,4.4,22.2,357.25860000000006
 561,Anselmino,Chelsea,DEF,4.5,22.2,0.0
-568,Barco,Chelsea,MID,5.3,13.05,314.189772
-583,Chavarria,Chelsea,DEF,4.9,22.2,386.70343888888885
+568,Barco,Chelsea,MID,5.3,13.05,316.48312799999997
+583,Chavarria,Chelsea,DEF,4.9,22.2,390.1747444444444
 662,Nicoll-Jazuli,Chelsea,MID,4.5,13.05,309.582
 669,Sharman-Lowe,Chelsea,GK,3.9,22.2,357.2343
 670,Subuloye,Chelsea,DEF,4.0,22.2,337.36500000000007
-91,Pinnock,Coventry City,DEF,4.5,21.58,349.8838
+690,Watson,Chelsea,MID,4.5,13.05,309.582
+91,Pinnock,Coventry City,DEF,4.5,21.58,351.133385
 104,Onyeka,Coventry City,MID,4.7,12.9,348.4627033333333
-110,Rushworth,Coventry City,GK,4.4,21.58,372.62718
+110,Rushworth,Coventry City,GK,4.4,21.58,373.95090000000005
 171,Dovin,Coventry City,GK,4.0,21.58,0.0
 172,Wilson,Coventry City,GK,4.3,21.58,357.28290000000004
-173,Thomas,Coventry City,DEF,3.9,21.58,393.77831944444443
+173,Thomas,Coventry City,DEF,3.9,21.58,395.172225
 174,Kitching,Coventry City,DEF,4.0,21.58,0.0
-175,van Ewijk,Coventry City,DEF,3.8,21.58,388.20269722222224
-176,Dasilva,Coventry City,DEF,4.0,21.58,339.470025
+175,van Ewijk,Coventry City,DEF,3.8,21.58,391.714
+176,Dasilva,Coventry City,DEF,4.0,21.58,340.720375
 177,Kesler-Hayden,Coventry City,DEF,3.9,21.58,374.85
 178,Bidwell,Coventry City,DEF,3.9,21.58,337.38795000000005
 179,Latibeaudiere,Coventry City,DEF,3.9,21.58,337.36500000000007
 180,Woolfenden,Coventry City,DEF,3.9,21.58,0.0
 181,Brau,Coventry City,DEF,4.0,21.58,0.0
-182,Amenda,Coventry City,DEF,3.8,21.58,377.03506666666664
-183,Rudoni,Coventry City,MID,5.0,12.9,277.7359
+182,Amenda,Coventry City,DEF,3.8,21.58,378.4237777777777
+183,Rudoni,Coventry City,MID,5.0,12.9,370.2894
 184,Grimes,Coventry City,MID,4.7,12.9,315.33645
-185,Sakamoto,Coventry City,MID,4.8,12.9,325.65655200000003
-186,Mason-Clark,Coventry City,MID,5.2,12.9,347.18861666666663
+185,Sakamoto,Coventry City,MID,4.8,12.9,327.949908
+186,Mason-Clark,Coventry City,MID,5.2,12.9,353.55905
 187,Eccles,Coventry City,MID,4.7,12.9,0.0
-188,Torp,Coventry City,MID,5.2,12.9,327.949908
+188,Torp,Coventry City,MID,5.2,12.9,329.66992500000003
 189,Shepherd,Coventry City,MID,4.2,12.9,309.62412000000006
 190,Tchaouna,Coventry City,MID,5.2,12.9,309.60306
 191,Borges Rodrigues,Coventry City,MID,4.5,12.9,0.0
 192,Andrews,Coventry City,MID,4.5,12.9,0.0
 193,Wright,Coventry City,FWD,5.3,10.0,0.0
-194,Thomas-Asante,Coventry City,FWD,5.0,10.0,328.7020230000001
+194,Thomas-Asante,Coventry City,FWD,5.0,10.0,332.7402
 195,Simms,Coventry City,FWD,4.7,10.0,310.83429
 196,Markelo,Coventry City,FWD,5.0,10.0,0.0
 197,Bassette,Coventry City,FWD,4.5,10.0,0.0
 492,Awoniyi,Coventry City,FWD,5.3,10.0,0.0
-575,Yirenkyi,Coventry City,MID,4.6,12.9,345.2774866666666
-584,Hamer,Coventry City,MID,5.2,12.9,319.923162
-599,Cherif,Coventry City,FWD,5.0,10.0,315.37935000000004
+575,Yirenkyi,Coventry City,MID,4.6,12.9,0.0
+584,Hamer,Coventry City,MID,5.2,12.9,322.7898570000001
+599,Cherif,Coventry City,FWD,5.0,10.0,316.526184
 623,Bentley,Coventry City,GK,3.9,21.58,357.40440000000007
-655,Gboho,Coventry City,MID,5.5,12.9,316.46160000000003
-656,Mfuni,Coventry City,DEF,4.0,21.58,354.281445
-42,Guessand,Crystal Palace,MID,5.3,12.78,349.07599999999996
-153,Disasi,Crystal Palace,DEF,4.4,21.11,390.8424194444445
-198,Henderson,Crystal Palace,GK,4.9,21.11,411.88
+655,Gboho,Coventry City,MID,5.5,12.9,318.18149999999997
+656,Mfuni,Coventry City,DEF,4.0,21.58,354.90628000000004
+42,Guessand,Crystal Palace,MID,5.3,12.78,350.34999999999997
+153,Disasi,Crystal Palace,DEF,4.4,21.11,400.5614138888888
+198,Henderson,Crystal Palace,GK,4.9,21.11,417.02850000000007
 199,Benitez,Crystal Palace,GK,4.4,21.11,357.2343
-202,Richards,Crystal Palace,DEF,4.8,21.11,348.729075
-203,Canvot,Crystal Palace,DEF,4.7,21.11,383.2060666666667
-204,Mitchell,Crystal Palace,DEF,4.2,21.11,188.78677083333332
+202,Richards,Crystal Palace,DEF,4.8,21.11,351.8538874999999
+203,Canvot,Crystal Palace,DEF,4.7,21.11,385.28870833333326
+204,Mitchell,Crystal Palace,DEF,4.2,21.11,380.3291000000001
 205,Sosa,Crystal Palace,DEF,4.5,21.11,0.0
 206,Chadi Riad,Crystal Palace,DEF,4.3,21.11,0.0
 207,Mingueza,Crystal Palace,DEF,4.2,21.11,387.34499999999997
 208,Sarr,Crystal Palace,MID,6.1,12.78,0.0
-210,Wharton,Crystal Palace,MID,5.2,12.78,364.48793333333333
-211,Yeremy,Crystal Palace,MID,5.5,12.78,368.3112333333333
+210,Wharton,Crystal Palace,MID,5.2,12.78,366.39958333333334
+211,Yeremy,Crystal Palace,MID,5.5,12.78,372.77175000000005
 212,Hughes,Crystal Palace,MID,4.2,12.78,311.67981000000003
-213,Lerma,Crystal Palace,MID,4.8,12.78,325.08321300000006
-214,Kamada,Crystal Palace,MID,5.0,12.78,322.85572800000006
+213,Lerma,Crystal Palace,MID,4.8,12.78,325.65655200000003
+214,Kamada,Crystal Palace,MID,5.0,12.78,329.73720000000003
 215,Devenny,Crystal Palace,MID,5.0,12.78,0.0
 216,Esse,Crystal Palace,MID,5.0,12.78,0.0
 217,M.França,Crystal Palace,MID,4.9,12.78,0.0
@@ -256,33 +257,34 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 219,J.Rak-Sakyi,Crystal Palace,MID,4.9,12.78,0.0
 220,Cardines,Crystal Palace,DEF,4.5,21.11,0.0
 221,Drakes-Thomas,Crystal Palace,MID,4.3,12.78,309.60306
-222,Strand Larsen,Crystal Palace,FWD,5.9,10.0,263.78976
+222,Strand Larsen,Crystal Palace,FWD,5.8,10.0,352.3568533333333
 223,Mateta,Crystal Palace,FWD,6.3,10.0,0.0
-224,Nketiah,Crystal Palace,FWD,5.2,10.0,345.96159
+224,Nketiah,Crystal Palace,FWD,5.2,10.0,348.51011
 225,Uche,Crystal Palace,FWD,5.0,10.0,0.0
 241,McNeil,Crystal Palace,MID,5.2,12.78,317.05646699999994
 555,Matthews,Crystal Palace,GK,3.9,21.11,357.5502
 577,Tomiyasu,Crystal Palace,DEF,4.3,21.11,374.90099999999995
-588,Khalaili,Crystal Palace,DEF,4.9,21.11,376.9837833333333
-595,Gozo,Crystal Palace,MID,4.8,12.78,310.7286
+588,Khalaili,Crystal Palace,DEF,4.9,21.11,381.8436111111111
+595,Gozo,Crystal Palace,MID,4.8,12.78,311.30190000000005
 633,Ahanor,Crystal Palace,DEF,4.5,21.11,0.0
 643,Chilwell,Crystal Palace,DEF,4.3,21.11,0.0
 644,Timber,Crystal Palace,MID,4.9,12.78,0.0
-647,Osorio,Crystal Palace,MID,5.4,12.78,341.13670500000006
+647,Osorio,Crystal Palace,MID,5.4,12.78,342.306666
 686,Benetton,Crystal Palace,GK,4.0,21.11,357.21000000000004
+691,Benamar,Crystal Palace,DEF,4.0,21.11,337.36500000000007
 21,Nørgaard,Everton,MID,4.8,12.89,0.0
 209,Johnson,Everton,MID,5.7,12.89,312.46975499999996
-226,Pickford,Everton,GK,5.5,21.58,370.36044000000004
+226,Pickford,Everton,GK,5.5,21.58,370.335375
 227,Travers,Everton,GK,5.0,21.58,357.21000000000004
 228,King,Everton,GK,4.4,21.58,357.21000000000004
-229,Tarkowski,Everton,DEF,6.1,21.58,384.6226388888889
+229,Tarkowski,Everton,DEF,6.1,21.58,384.5706944444444
 230,Branthwaite,Everton,DEF,5.5,21.58,401.18809999999996
 231,Keane,Everton,DEF,4.6,21.58,341.8544875
 232,O'Brien,Everton,DEF,4.8,21.58,353.05578749999995
-233,Mykolenko,Everton,DEF,4.5,21.58,384.4225583333333
+233,Mykolenko,Everton,DEF,4.4,21.58,384.3964444444444
 234,Patterson,Everton,DEF,4.5,21.58,0.0
 235,Aznou,Everton,DEF,4.0,21.58,0.0
-236,Dewsbury-Hall,Everton,MID,6.7,12.89,332.810088
+236,Dewsbury-Hall,Everton,MID,6.6,12.89,332.71992000000006
 238,Grealish,Everton,MID,6.5,12.89,0.0
 239,Garner,Everton,MID,6.0,12.89,365.05066000000005
 242,George,Everton,MID,5.5,12.89,316.526184
@@ -292,8 +294,8 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 246,Röhl,Everton,MID,4.9,12.89,356.71999999999997
 247,Hackney,Everton,MID,5.2,12.89,358.0183533333334
 248,Beto,Everton,FWD,5.4,10.0,0.0
-249,Barry,Everton,FWD,5.7,10.0,332.181525
-649,Maitland-Niles,Everton,DEF,4.3,21.58,339.4469475
+249,Barry,Everton,FWD,5.7,10.0,332.002125
+649,Maitland-Niles,Everton,DEF,4.3,21.58,339.42387
 654,Graham,Everton,MID,4.3,12.89,309.60306
 676,G. Pickford,Everton,GK,4.0,21.58,357.2343
 250,Leno,Fulham,GK,4.5,21.27,373.36189499999995
@@ -303,7 +305,7 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 254,Robinson,Fulham,DEF,4.3,21.27,383.41460000000006
 255,J.Cuenca,Fulham,DEF,4.4,21.27,337.36500000000007
 256,Tete,Fulham,DEF,4.4,21.27,394.3403111111111
-257,Bassey,Fulham,DEF,4.5,21.27,383.4406666666667
+257,Bassey,Fulham,DEF,4.5,21.27,383.41460000000006
 258,Castagne,Fulham,DEF,4.5,21.27,345.0496800000001
 261,Iwobi,Fulham,MID,5.4,12.82,321.2445600000001
 262,Smith Rowe,Fulham,MID,5.2,12.82,344.0034
@@ -314,13 +316,13 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 268,King,Fulham,MID,5.1,12.82,0.0
 269,Sessegnon,Fulham,DEF,4.3,21.27,0.0
 270,Reed,Fulham,MID,4.2,12.82,310.91884200000004
-271,Muniz,Fulham,FWD,5.3,10.0,332.7402
-272,Kusi-Asare,Fulham,FWD,4.2,10.0,310.34016
+271,Muniz,Fulham,FWD,5.3,10.0,332.71758
+272,Kusi-Asare,Fulham,FWD,4.2,10.0,310.36122
 569,Gonzalo,Fulham,FWD,5.6,10.0,314.02176000000003
 570,Palacios,Fulham,MID,5.2,12.82,314.189772
 580,Charles,Fulham,MID,4.9,12.82,359.92948333333334
 610,De Fougerolles,Fulham,DEF,4.0,21.27,0.0
-626,Zepa,Fulham,MID,4.4,12.82,313.659099
+626,Zepa,Fulham,MID,4.3,12.82,313.659099
 635,Larsson,Fulham,MID,5.0,12.82,353.535
 636,Ángel,Fulham,MID,5.0,12.82,312.44849999999997
 650,Affengruber,Fulham,DEF,4.3,21.27,386.72974166666665
@@ -331,18 +333,18 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 274,Butland,Hull City,GK,4.4,21.27,396.927
 275,Cartwright,Hull City,GK,4.0,21.27,0.0
 276,Lo-Tutala,Hull City,GK,4.0,21.27,0.0
-277,Egan,Hull City,DEF,3.9,21.27,362.33375
+277,Egan,Hull City,DEF,3.9,21.27,362.35831500000006
 278,Hughes,Hull City,DEF,3.9,21.27,374.8755
-279,Ajayi,Hull City,DEF,4.2,21.27,411.5575333333333
+279,Ajayi,Hull City,DEF,4.2,21.27,411.6130666666666
 280,Coyle,Hull City,DEF,4.0,21.27,0.0
 281,Drameh,Hull City,DEF,4.0,21.27,0.0
 282,Giles,Hull City,DEF,4.0,21.27,197.35791111111112
 283,Jacob,Hull City,DEF,4.0,21.27,0.0
 284,McCarthy,Hull City,DEF,4.0,21.27,337.38795000000005
 285,McNair,Hull City,DEF,3.9,21.27,378.3465694444444
-286,Belloumi,Hull City,MID,5.0,12.82,363.36663999999996
+286,Belloumi,Hull City,MID,5.0,12.82,363.3420266666667
 287,Millar,Hull City,MID,5.0,12.82,0.0
-288,Dowell,Hull City,MID,4.2,12.82,309.62412000000006
+288,Dowell,Hull City,MID,4.2,12.82,309.64518000000004
 289,Crooks,Hull City,MID,4.3,12.82,360.0274166666667
 290,Slater,Hull City,MID,4.5,12.82,333.32831999999996
 291,Matazo,Hull City,MID,4.5,12.82,0.0
@@ -357,11 +359,11 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 340,Gelhardt,Hull City,MID,5.0,12.82,345.891
 556,Targett,Hull City,DEF,3.8,21.27,0.0
 563,Morita,Hull City,MID,4.9,12.82,0.0
-572,Tzolakis,Hull City,GK,4.7,21.27,392.9309999999999
+572,Tzolakis,Hull City,GK,4.7,21.27,392.98392
 574,Hjertø-Dahl,Hull City,MID,4.7,12.82,312.44849999999997
 576,Stroud,Hull City,MID,4.8,12.82,0.0
 585,Herrington,Hull City,DEF,3.9,21.27,343.729375
-586,Mendy,Hull City,DEF,4.1,21.27,304.43288333333334
+586,Mendy,Hull City,DEF,4.1,21.27,304.41223541666665
 589,Gourna-Douath,Hull City,MID,4.9,12.82,0.0
 617,Cho,Hull City,MID,5.0,12.82,351.624
 632,Ansah,Hull City,FWD,4.9,10.0,356.7442666666666
@@ -369,7 +371,7 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 638,Norton-Cuffy,Hull City,DEF,3.9,21.27,0.0
 642,Thomas,Hull City,MID,5.5,12.82,330.816603
 645,Mouzakitis,Hull City,MID,5.0,12.82,311.30190000000005
-259,Diop,Ipswich Town,DEF,3.8,21.42,353.64844999999997
+259,Diop,Ipswich Town,DEF,3.8,21.42,353.6723774999999
 267,Lukić,Ipswich Town,MID,4.9,12.86,354.8331366666667
 300,Walton,Ipswich Town,GK,4.4,21.42,372.55117499999994
 301,Palmer,Ipswich Town,GK,3.8,21.42,357.8904
@@ -379,7 +381,7 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 305,Davis,Ipswich Town,DEF,3.9,21.42,396.967
 306,Greaves,Ipswich Town,DEF,3.8,21.42,341.99397250000004
 307,Johnson,Ipswich Town,DEF,4.0,21.42,0.0
-308,Furlong,Ipswich Town,DEF,3.9,21.42,0.0
+308,Furlong,Ipswich Town,DEF,3.8,21.42,0.0
 309,Núñez,Ipswich Town,MID,4.7,12.86,311.323077
 310,Matusiwa,Ipswich Town,MID,4.9,12.86,352.261
 311,Burns,Ipswich Town,MID,5.0,12.86,0.0
@@ -401,7 +403,7 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 564,Scherpen,Ipswich Town,GK,4.3,21.42,357.30719999999997
 571,Florentino,Ipswich Town,MID,4.8,12.86,365.02583000000004
 591,Enciso,Ipswich Town,MID,5.5,12.86,358.8261733333334
-592,Ouattara,Ipswich Town,DEF,4.0,21.42,355.07525999999996
+592,Ouattara,Ipswich Town,DEF,4.0,21.42,355.0994
 602,Humphreys,Ipswich Town,MID,4.5,12.86,0.0
 619,Palacios,Ipswich Town,MID,4.9,12.86,0.0
 640,Flemming,Ipswich Town,FWD,5.4,10.0,317.05646699999994
@@ -413,7 +415,7 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 331,Gudmundsson,Leeds,DEF,4.5,21.43,203.07137500000005
 332,Justin,Leeds,DEF,4.6,21.43,398.6233666666667
 333,Bornauw,Leeds,DEF,4.5,21.43,0.0
-334,Muharemović,Leeds,DEF,5.5,21.43,370.7447975
+334,Muharemović,Leeds,DEF,5.5,21.43,370.769745
 335,Stach,Leeds,MID,5.9,12.86,174.37357166666663
 336,Okafor,Leeds,MID,5.6,12.86,350.49299999999994
 337,Aaronson,Leeds,MID,5.1,12.86,0.0
@@ -424,12 +426,12 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 343,James,Leeds,MID,4.9,12.86,358.0183533333334
 344,Gruev,Leeds,MID,5.0,12.86,345.25399999999996
 345,Tanaka,Leeds,MID,4.9,12.86,322.833771
-346,Calvert-Lewin,Leeds,FWD,6.5,10.0,391.5086933333333
+346,Calvert-Lewin,Leeds,FWD,6.5,10.0,391.4043466666667
 347,Nmecha,Leeds,FWD,5.2,10.0,353.60715
 348,Piroe,Leeds,FWD,5.0,10.0,0.0
 349,Mateo Joseph,Leeds,FWD,4.4,10.0,0.0
 385,Trafford,Leeds,GK,5.2,21.43,392.0049
-598,Elvedi,Leeds,DEF,4.5,21.43,411.1703111111112
+598,Elvedi,Leeds,DEF,4.5,21.43,411.19826666666665
 603,Lienou,Leeds,DEF,4.0,21.43,337.38795000000005
 604,Cresswell,Leeds,MID,4.4,12.86,309.60306
 625,Cairns,Leeds,GK,3.9,21.43,357.25860000000006
@@ -437,54 +439,54 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 641,Bard,Leeds,DEF,4.5,21.43,342.363
 648,Bahoya,Leeds,MID,4.7,12.86,345.25399999999996
 687,Mills,Leeds,MID,4.5,12.86,309.582
-350,A.Becker,Liverpool,GK,5.5,21.89,379.63926000000004
+350,A.Becker,Liverpool,GK,5.5,21.89,379.61352
 351,Mamardashvili,Liverpool,GK,4.8,21.89,357.2343
 352,Woodman,Liverpool,GK,3.9,21.89,357.40440000000007
 353,Pecsi,Liverpool,GK,4.0,21.89,0.0
 354,Jaros,Liverpool,GK,4.0,21.89,0.0
 355,Davies,Liverpool,GK,3.9,21.89,357.2343
-356,Virgil,Liverpool,DEF,6.4,21.89,96.53138333333332
+356,Virgil,Liverpool,DEF,6.4,21.89,96.51835
 357,Frimpong,Liverpool,DEF,5.1,21.89,379.9933027777778
 358,Kerkez,Liverpool,DEF,5.2,21.89,0.0
 359,Gomez,Liverpool,DEF,4.9,21.89,387.37134999999995
 360,Bradley,Liverpool,DEF,4.9,21.89,0.0
 361,Lucky,Liverpool,DEF,3.9,21.89,337.38795000000005
-362,Jacquet,Liverpool,DEF,5.3,21.89,403.14989999999995
+362,Jacquet,Liverpool,DEF,5.3,21.89,403.0954055555555
 363,Leoni,Liverpool,DEF,3.9,21.89,374.85
 364,Tsimikas,Liverpool,DEF,4.8,21.89,340.51191249999994
 365,Ramsay,Liverpool,DEF,4.0,21.89,0.0
-366,Wirtz,Liverpool,MID,8.1,12.97,384.03456
-367,Gakpo,Liverpool,MID,7.0,12.97,273.39195
-368,Szoboszlai,Liverpool,MID,6.9,12.97,378.65828
+366,Wirtz,Liverpool,MID,8.1,12.97,383.75428
+367,Gakpo,Liverpool,MID,7.0,12.97,273.3549
+368,Szoboszlai,Liverpool,MID,6.9,12.97,378.68376
 369,Ngumoha,Liverpool,MID,5.7,12.97,317.18586899999997
 370,Chiesa,Liverpool,MID,5.3,12.97,345.25399999999996
 371,Gravenberch,Liverpool,MID,5.8,12.97,0.0
-372,Mac Allister,Liverpool,MID,5.4,12.97,365.27413
+372,Mac Allister,Liverpool,MID,5.4,12.97,365.2989600000001
 373,C.Jones,Liverpool,MID,5.5,12.97,0.0
 374,Endo,Liverpool,MID,4.8,12.97,0.0
 375,Nyoni,Liverpool,MID,4.8,12.97,323.936535
 376,Bajcetic,Liverpool,MID,5.0,12.97,0.0
 377,Munoz,Liverpool,MID,6.4,12.97,358.14011999999997
 378,McConnell,Liverpool,MID,4.3,12.97,311.34425400000003
-379,Isak,Liverpool,FWD,9.1,10.0,361.7432
+379,Isak,Liverpool,FWD,9.1,10.0,361.3792
 380,Ekitiké,Liverpool,FWD,7.4,10.0,0.0
 381,Koumas,Liverpool,MID,4.8,12.97,314.1684
 382,Danns,Liverpool,FWD,4.5,10.0,344.02680000000004
 383,Elliott,Liverpool,MID,5.4,12.97,0.0
-579,Araujo,Liverpool,DEF,5.5,21.89,392.0122083333334
-627,Barcola,Liverpool,MID,8.0,12.97,267.9586
+579,Araujo,Liverpool,DEF,5.5,21.89,391.9856222222222
+627,Barcola,Liverpool,MID,8.0,12.97,267.9404
 678,Chambers,Liverpool,DEF,4.0,21.89,337.36500000000007
 682,Ndiaye,Liverpool,DEF,4.0,21.89,337.36500000000007
 688,Wright,Liverpool,FWD,4.5,10.0,309.582
 155,Enzo,Man City,MID,6.8,12.9,340.89198000000005
-237,Ndiaye,Man City,MID,5.6,12.9,327.71466000000004
-384,Donnarumma,Man City,GK,5.3,21.58,377.29116
+237,Ndiaye,Man City,MID,5.6,12.9,327.69243000000006
+384,Donnarumma,Man City,GK,5.3,21.58,377.2656
 386,Bettinelli,Man City,GK,4.4,21.58,357.21000000000004
-387,O'Reilly,Man City,DEF,6.1,21.58,394.1518472222222
-388,Guéhi,Man City,DEF,5.8,21.58,398.6358333333333
+387,O'Reilly,Man City,DEF,6.1,21.58,394.1251666666667
+388,Guéhi,Man City,DEF,5.8,21.58,398.6089166666667
 389,Matheus N.,Man City,DEF,5.9,21.58,390.3605166666666
 390,Rúben,Man City,DEF,5.4,21.58,348.98994000000005
-391,Gvardiol,Man City,DEF,5.5,21.58,409.5170138888889
+391,Gvardiol,Man City,DEF,5.5,21.58,409.57207500000004
 392,Aït-Nouri,Man City,DEF,5.1,21.58,337.43385
 393,Khusanov,Man City,DEF,5.3,21.58,393.9138
 394,Alleyne,Man City,DEF,5.0,21.58,0.0
@@ -492,8 +494,8 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 396,Vitor Reis,Man City,DEF,4.4,21.58,337.36500000000007
 397,Semenyo,Man City,MID,8.1,12.9,353.48312999999996
 398,Foden,Man City,MID,6.7,12.9,347.4956333333333
-399,Cherki,Man City,MID,7.4,12.9,317.887128
-400,Doku,Man City,MID,7.4,12.9,371.46538
+399,Cherki,Man City,MID,7.4,12.9,317.823012
+400,Doku,Man City,MID,7.4,12.9,371.51581999999996
 402,Rodrigo,Man City,MID,6.5,12.9,0.0
 404,Reijnders,Man City,MID,6.0,12.9,0.0
 406,Kovačić,Man City,MID,5.3,12.9,0.0
@@ -509,39 +511,39 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 622,Braithwaite,Man City,DEF,3.9,21.58,337.41089999999997
 628,Allan,Man City,MID,6.0,12.9,310.7286
 653,Samba,Man City,MID,4.4,12.9,309.582
-43,Tielemans,Man Utd,MID,5.5,12.93,356.9626666666667
+43,Tielemans,Man Utd,MID,5.5,12.93,366.5241666666667
 131,Baleba,Man Utd,MID,4.8,12.93,0.0
-162,Andrey Santos,Man Utd,MID,4.6,12.93,316.547712
+162,Andrey Santos,Man Utd,MID,4.6,12.93,317.12116799999995
 325,Darlow,Man Utd,GK,4.4,21.74,396.9
-412,Lammens,Man Utd,GK,4.7,21.74,367.25282999999996
+412,Lammens,Man Utd,GK,4.7,21.74,375.22215000000006
 413,Bayindir,Man Utd,GK,4.5,21.74,0.0
 414,Heaton,Man Utd,GK,4.0,21.74,396.927
-415,Dorgu,Man Utd,MID,5.7,12.93,349.1472399999999
+415,Dorgu,Man Utd,MID,5.7,12.93,266.16105749999997
 416,De Ligt,Man Utd,DEF,4.9,21.74,95.10730277777779
-417,Dalot,Man Utd,DEF,4.6,21.74,348.2461475
-418,Maguire,Man Utd,DEF,4.5,21.74,382.77861111111116
+417,Dalot,Man Utd,DEF,4.6,21.74,348.871365
+418,Maguire,Man Utd,DEF,4.5,21.74,388.3463
 419,Martinez,Man Utd,DEF,4.8,21.74,188.22154444444442
 420,Yoro,Man Utd,DEF,4.8,21.74,0.0
-421,Heaven,Man Utd,DEF,4.2,21.74,378.3723055555555
-422,Mazraoui,Man Utd,DEF,4.3,21.74,376.3151166666666
-423,Shaw,Man Utd,DEF,4.2,21.74,387.3610083333333
+421,Heaven,Man Utd,DEF,4.2,21.74,379.7608277777778
+422,Mazraoui,Man Utd,DEF,4.3,21.74,385.3673333333333
+423,Shaw,Man Utd,DEF,4.2,21.74,394.34220000000005
 424,Amass,Man Utd,DEF,3.9,21.74,337.41089999999997
 425,Fredricson,Man Utd,DEF,4.0,21.74,0.0
-426,B.Fernandes,Man Utd,MID,11.7,12.93,390.8904999999999
-427,Mbeumo,Man Utd,MID,7.5,12.93,326.316315
-428,Cunha,Man Utd,MID,7.7,12.93,363.0958933333334
-429,Rashford,Man Utd,MID,6.8,12.93,352.5006333333334
-430,Mount,Man Utd,MID,5.4,12.93,351.64792
+426,B.Fernandes,Man Utd,MID,11.7,12.93,397.5113999999999
+427,Mbeumo,Man Utd,MID,7.5,12.93,329.18184
+428,Cunha,Man Utd,MID,7.7,12.93,272.26654
+429,Rashford,Man Utd,MID,6.8,12.93,364.7110133333333
+430,Mount,Man Utd,MID,5.4,12.93,358.0183533333334
 431,Amad,Man Utd,MID,5.6,12.93,348.51011
-432,Mainoo,Man Utd,MID,5.5,12.93,355.0503666666667
+432,Mainoo,Man Utd,MID,5.5,12.93,360.14983333333333
 433,Ugarte,Man Utd,MID,5.0,12.93,0.0
 434,J.Fletcher,Man Utd,MID,4.8,12.93,309.582
-435,Lacey,Man Utd,MID,4.9,12.93,312.46975499999996
+435,Lacey,Man Utd,MID,4.9,12.93,313.61643300000003
 436,Collyer,Man Utd,MID,5.0,12.93,0.0
 437,Bendito Mantato,Man Utd,MID,4.3,12.93,309.60306
 438,Fletcher,Man Utd,MID,4.3,12.93,309.64518000000004
 439,Šeško,Man Utd,FWD,6.8,10.0,0.0
-440,Zirkzee,Man Utd,FWD,5.3,10.0,317.12116799999995
+440,Zirkzee,Man Utd,FWD,5.3,10.0,318.26808
 441,Obi,Man Utd,FWD,4.5,10.0,0.0
 683,Armer,Man Utd,DEF,4.0,21.74,337.36500000000007
 684,Munro,Man Utd,DEF,4.0,21.74,337.36500000000007
@@ -549,14 +551,14 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 442,Pope,Newcastle,GK,4.8,21.58,357.40440000000007
 443,Gillespie,Newcastle,GK,4.4,21.58,357.21000000000004
 444,Jaouen,Newcastle,GK,4.4,21.58,0.0
-445,Thiaw,Newcastle,DEF,4.9,21.58,303.95798125
+445,Thiaw,Newcastle,DEF,4.9,21.58,303.93733333333336
 446,Schär,Newcastle,DEF,4.8,21.58,376.28952222222216
 447,Botman,Newcastle,DEF,5.0,21.58,377.0607083333333
 448,Burn,Newcastle,DEF,4.8,21.58,402.8357777777778
-449,Hall,Newcastle,DEF,5.2,21.58,416.6813333333334
+449,Hall,Newcastle,DEF,5.2,21.58,416.7653416666667
 450,Livramento,Newcastle,DEF,4.8,21.58,0.0
 451,A.Murphy,Newcastle,DEF,4.0,21.58,0.0
-453,Barnes,Newcastle,MID,6.6,12.89,362.89968
+453,Barnes,Newcastle,MID,6.7,12.89,363.190776
 454,Elanga,Newcastle,MID,5.9,12.89,358.50541999999996
 456,J.Ramsey,Newcastle,MID,4.8,12.89,364.41357333333326
 457,J.Murphy,Newcastle,MID,5.9,12.89,336.57288600000004
@@ -573,57 +575,57 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 567,Horníček,Newcastle,GK,5.0,21.58,385.30728
 593,Dedić,Newcastle,DEF,4.3,21.58,377.1119916666666
 609,Shahar,Newcastle,DEF,4.0,21.58,0.0
-634,Fernandez-Pardo,Newcastle,FWD,5.8,10.0,368.3112333333333
+634,Fernandez-Pardo,Newcastle,FWD,5.8,10.0,368.33628
 659,Miley,Newcastle,MID,4.5,12.89,309.60306
 663,Pivas,Newcastle,DEF,4.0,21.58,337.36500000000007
 664,Salia,Newcastle,FWD,4.5,10.0,309.62412000000006
 665,Mills,Newcastle,MID,4.5,12.89,309.582
 666,Thompson,Newcastle,MID,4.5,12.89,309.582
 681,Bernardinho Cá,Newcastle,FWD,4.5,10.0,309.582
-167,Delap,Nott'm Forest,FWD,5.3,10.0,370.0380666666667
+167,Delap,Nott'm Forest,FWD,5.3,10.0,371.31406
 201,Muñoz,Nott'm Forest,DEF,5.2,21.42,358.23216
-467,Sels,Nott'm Forest,GK,4.9,21.42,372.06648
+467,Sels,Nott'm Forest,GK,4.9,21.42,374.71464
 468,John,Nott'm Forest,GK,4.4,21.42,357.2343
-469,N.Williams,Nott'm Forest,DEF,4.7,21.42,388.42535
+469,N.Williams,Nott'm Forest,DEF,4.7,21.42,389.7911111111111
 470,Morato,Nott'm Forest,DEF,5.0,21.42,0.0
-471,Milenković,Nott'm Forest,DEF,5.4,21.42,381.9734722222222
-472,Murillo,Nott'm Forest,DEF,5.5,21.42,396.13258333333334
+471,Milenković,Nott'm Forest,DEF,5.4,21.42,383.3624666666667
+472,Murillo,Nott'm Forest,DEF,5.5,21.42,397.52252222222216
 473,Aina,Nott'm Forest,DEF,4.0,21.42,337.5945000000001
-474,Jair Cunha,Nott'm Forest,DEF,4.4,21.42,390.8955916666667
+474,Jair Cunha,Nott'm Forest,DEF,4.4,21.42,295.77535
 475,Savona,Nott'm Forest,DEF,4.5,21.42,0.0
 476,O.Richards,Nott'm Forest,DEF,3.9,21.42,337.41089999999997
 477,Abbott,Nott'm Forest,DEF,4.0,21.42,0.0
-478,Netz,Nott'm Forest,DEF,4.4,21.42,340.48875
+478,Netz,Nott'm Forest,DEF,4.4,21.42,342.363
 479,Bindon,Nott'm Forest,DEF,4.0,21.42,0.0
-480,Gibbs-White,Nott'm Forest,MID,8.0,12.86,377.50557000000003
-482,Hudson-Odoi,Nott'm Forest,MID,5.7,12.86,345.91453
-483,Ndoye,Nott'm Forest,MID,5.4,12.86,367.67401666666666
+480,Gibbs-White,Nott'm Forest,MID,7.9,12.86,368.9710266666667
+482,Hudson-Odoi,Nott'm Forest,MID,5.7,12.86,346.55157333333335
+483,Ndoye,Nott'm Forest,MID,5.4,12.86,373.40896666666663
 484,Hutchinson,Nott'm Forest,MID,5.4,12.86,0.0
 485,Bakwa,Nott'm Forest,MID,5.5,12.86,0.0
-486,McAtee,Nott'm Forest,MID,5.5,12.86,261.3470275
+486,McAtee,Nott'm Forest,MID,5.5,12.86,345.2774866666666
 487,Dominguez,Nott'm Forest,MID,4.7,12.86,257.98499999999996
-488,I.Sangaré,Nott'm Forest,MID,4.6,12.86,355.49436000000003
-489,Yates,Nott'm Forest,MID,4.3,12.86,360.14983333333333
+488,I.Sangaré,Nott'm Forest,MID,4.6,12.86,360.59105333333326
+489,Yates,Nott'm Forest,MID,4.3,12.86,362.06213333333335
 490,Wood,Nott'm Forest,FWD,5.6,10.0,0.0
-491,Igor Jesus,Nott'm Forest,FWD,5.6,10.0,355.71198000000004
+491,Igor Jesus,Nott'm Forest,FWD,5.6,10.0,351.88712000000004
 493,Kalimuendo,Nott'm Forest,FWD,5.3,10.0,310.7286
-558,Schlager,Nott'm Forest,MID,4.9,12.86,365.02583000000004
-581,Diomande,Nott'm Forest,DEF,5.3,21.42,351.8538874999999
+558,Schlager,Nott'm Forest,MID,4.9,12.86,365.6628733333333
+581,Diomande,Nott'm Forest,DEF,5.3,21.42,357.47855000000004
 590,Benda,Nott'm Forest,GK,4.5,21.42,357.2343
 679,McDonnell,Nott'm Forest,MID,4.5,12.86,309.582
-112,Van Hecke,Spurs,DEF,5.1,21.27,404.41347222222225
+112,Van Hecke,Spurs,DEF,5.1,21.27,404.38631944444455
 147,Tosin,Spurs,DEF,4.3,21.27,0.0
 401,Marmoush,Spurs,FWD,7.0,10.0,355.17105000000004
 403,Sávio,Spurs,MID,6.4,12.82,0.0
 455,Tonali,Spurs,MID,5.1,12.82,357.0597333333333
 494,Vicario,Spurs,GK,4.5,21.27,0.0
-495,Austin,Spurs,GK,4.0,21.27,357.42870000000005
+495,Austin,Spurs,GK,4.0,21.27,357.40440000000007
 496,Kinsky,Spurs,GK,4.5,21.27,387.92429999999996
 497,Dubravka,Spurs,GK,3.8,21.27,360.3204
 498,Senesi,Spurs,DEF,5.6,21.27,339.21341000000007
 499,Pedro Porro,Spurs,DEF,5.3,21.27,386.59912499999996
 500,Romero,Spurs,DEF,5.0,21.27,0.0
-502,Robertson,Spurs,DEF,4.3,21.27,398.5963083333334
+502,Robertson,Spurs,DEF,4.3,21.27,398.56925
 503,Van de Ven,Spurs,DEF,5.0,21.27,398.0357333333333
 505,Spence,Spurs,DEF,4.5,21.27,0.0
 506,Udogie,Spurs,DEF,4.4,21.27,390.20128333333327
@@ -632,10 +634,10 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 509,Byfield,Spurs,DEF,4.0,21.27,337.38795000000005
 510,Rowswell,Spurs,DEF,3.9,21.27,337.38795000000005
 511,Souza,Spurs,DEF,4.0,21.27,0.0
-512,Kudus,Spurs,MID,6.4,12.82,368.48656
+512,Kudus,Spurs,MID,6.4,12.82,368.4615133333333
 513,Xavi,Spurs,MID,5.9,12.82,0.0
 514,Tel,Spurs,MID,5.6,12.82,347.2122333333333
-515,Maddison,Spurs,MID,6.3,12.82,385.8044666666666
+515,Maddison,Spurs,MID,6.3,12.82,385.88311666666664
 516,Bentancur,Spurs,MID,5.4,12.82,351.64792
 517,Odobert,Spurs,MID,5.5,12.82,0.0
 518,P.M.Sarr,Spurs,MID,4.9,12.82,0.0
@@ -644,30 +646,30 @@ id,web_name,team_name,position,price,ep_total,exp_minutes
 521,Kulusevski,Spurs,MID,6.5,12.82,350.34999999999997
 522,Gray,Spurs,MID,4.8,12.82,322.23843600000004
 523,Moore,Spurs,MID,5.0,12.82,0.0
-524,Olusesi,Spurs,MID,4.3,12.82,309.72942
+524,Olusesi,Spurs,MID,4.3,12.82,309.70836
 525,Fernandes,Spurs,MID,5.5,12.82,320.03197199999994
 526,Solanke,Spurs,FWD,5.8,10.0,319.54533
 527,Richarlison,Spurs,FWD,5.9,10.0,0.0
 528,Scarlett,Spurs,FWD,4.5,10.0,0.0
 578,Mudryk,Spurs,MID,5.2,12.82,0.0
 601,Williams-Barnett,Spurs,MID,4.4,12.82,354.9296833333333
-671,Gunter,Spurs,GK,4.0,21.27,357.21000000000004
+671,Gunter,Spurs,GK,3.9,21.27,357.21000000000004
 689,Knightbridge,Spurs,GK,4.0,21.27,357.21000000000004
 501,Danso,Sunderland,DEF,5.0,21.27,404.7542277777778
-529,Roefs,Sunderland,GK,4.8,21.27,379.60677
+529,Roefs,Sunderland,GK,4.8,21.27,379.580985
 530,Patterson,Sunderland,GK,4.0,21.27,0.0
 531,Ellborg,Sunderland,GK,4.4,21.27,357.2343
 532,Ballard,Sunderland,DEF,4.7,21.27,376.4174944444444
 533,Mukiele,Sunderland,DEF,5.3,21.27,408.61426666666665
-534,Hume,Sunderland,DEF,4.2,21.27,374.41378
+534,Hume,Sunderland,DEF,4.2,21.27,374.46461
 535,Alderete,Sunderland,DEF,4.8,21.27,281.15662499999996
 536,Reinildo,Sunderland,DEF,4.4,21.27,397.8116166666667
 537,Seelt,Sunderland,DEF,4.5,21.27,0.0
 538,Hjelde,Sunderland,DEF,4.0,21.27,0.0
-539,O'Nien,Sunderland,DEF,3.9,21.27,372.5101625
+539,O'Nien,Sunderland,DEF,3.9,21.27,372.53544999999997
 540,Masuaku,Sunderland,DEF,4.0,21.27,0.0
 541,Meunier,Sunderland,DEF,4.4,21.27,93.72524999999999
-542,E.Le Fée,Sunderland,MID,5.6,12.82,172.81489333333332
+542,E.Le Fée,Sunderland,MID,5.6,12.82,172.80315
 543,Diarra,Sunderland,MID,5.3,12.82,350.34999999999997
 544,Xhaka,Sunderland,MID,5.2,12.82,0.0
 545,Sadiki,Sunderland,MID,4.7,12.82,366.32483333333334
